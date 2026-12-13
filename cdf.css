@@ -1,0 +1,114 @@
+/* ===== 폰트 설정: 여기만 바꾸면 전체에 적용돼요 =====
+   1) 폰트 파일을 fonts/ 폴더에 넣고 아래처럼 등록
+   @font-face{font-family:'MyPoint';src:url('fonts/MyPoint.woff2') format('woff2');}
+   2) 아래 변수에 폰트 이름 입력 (--font-point: 초록 손글씨 느낌 문구용) */
+:root{--font-main:'Pretendard',sans-serif;--font-point:'Pretendard',sans-serif}
+:root{--g:#00ff00;--o:#ff4d00;--bg:#000;--card:#2b2b2b;--box:#333}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#111;font-family:var(--font-main);color:#fff;-webkit-font-smoothing:antialiased}
+.app{max-width:430px;min-height:100vh;margin:0 auto;background:#000 url('cdf_picture/background.png') center top/100% auto repeat-y;padding:28px 24px 48px;padding-top:max(28px,env(safe-area-inset-top));overflow:hidden}
+.logo{text-align:center;margin-bottom:28px}
+.logo img{width:150px;max-width:60%}
+.screen{display:none}.screen.active{display:block}
+.hero{font-size:40px;font-weight:800;line-height:1.25;letter-spacing:-2px}
+.hero em{font-style:normal;color:var(--o)}
+.hero mark{background:var(--o);color:#fff;padding:0 6px}
+.sub-green{color:var(--g);font-size:25px;font-weight:700;letter-spacing:-1.5px;margin:14px 0 30px}
+.btn{width:100%;height:52px;border:0;border-radius:18px;background:var(--g);color:#000;font:700 18px var(--font-main);cursor:pointer;margin-top:8px}
+.btn:active{transform:scale(.98)}
+.btn.sub{margin-top:12px}
+.art{display:block;width:100%;margin-top:30px}.art.small{width:70%;margin:12px auto}
+.title-green{color:var(--g);font-size:32px;font-weight:800;letter-spacing:-1.5px}
+.desc{color:#ccc;font-size:14px;line-height:1.4;margin:8px 0 28px}
+.label{display:block;font-size:22px;font-weight:700;margin:18px 0 10px}
+.field{width:100%;height:50px;border:2px solid var(--g);border-radius:18px;background:transparent;color:#fff;font:600 17px var(--font-main);padding:0 18px;outline:none}
+.field::placeholder{color:#777}
+.row3{display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:10px}
+.error{color:var(--o);font-size:14px;min-height:20px;margin:12px 0 4px}
+.ask{font-family:var(--font-point);color:var(--g);text-align:center;font-size:26px;font-weight:800;margin-top:34px}
+.foot{font-family:var(--font-point);text-align:center;font-size:14px;font-weight:700;margin-top:14px}
+/* 분석 중 */
+.load-title{text-align:center;font-size:34px;font-weight:800;letter-spacing:-2px;line-height:1.35;margin:70px 0 60px}
+.load-ring{position:relative;width:260px;height:260px;margin:0 auto 60px;display:flex;align-items:center;justify-content:center}
+.load-ring img{width:55%;position:relative}
+.ring-spin{position:absolute;inset:0;border-radius:50%;border:12px solid var(--g);border-top-color:#0a3d0a;animation:spin 1.2s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.load-msg{font-family:var(--font-point);text-align:center;color:var(--g);font-size:24px;font-weight:800;line-height:1.6;letter-spacing:-1px}
+
+/* 결과 */
+.sec-title{display:flex;align-items:center;gap:8px;font-size:24px;font-weight:800;margin:6px 0 14px}
+.sec-title .zodiac{color:var(--g);font-size:26px}
+.dash{border:1.5px dashed var(--o);border-radius:10px;padding:14px;font-size:13px;line-height:1.5;text-align:center;white-space:pre-line}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:16px 0}
+.two h4{color:var(--o);font-size:15px;margin-bottom:8px}
+.two div div{background:var(--box);border-radius:10px;padding:14px 8px;font-size:12px;line-height:1.6;text-align:center;white-space:pre-line;min-height:70px;display:flex;align-items:center;justify-content:center}
+.oneline{background:var(--o);border-radius:12px;padding:16px;font-size:13px;line-height:1.5;text-align:center;font-weight:600;white-space:pre-line;margin:6px 0 34px}
+.tagline{color:var(--g);font-size:22px;font-weight:800;letter-spacing:-1px;margin:0 0 18px}
+.card{background:var(--card);border-radius:14px;padding:22px 18px;text-align:center;margin-bottom:16px}
+.card h3{font-size:17px;font-weight:800;margin-bottom:8px}
+.card .tag{color:var(--o);font-size:15px;font-weight:700;margin-bottom:14px}
+.card p{font-size:12.5px;line-height:1.6;color:#eee;margin-bottom:12px;white-space:pre-line}
+.song{display:flex;justify-content:space-between;align-items:center;font-size:24px;font-weight:800;margin:34px 0 10px}
+.song span{color:var(--g);font-size:18px}
+.song-text{text-align:center;font-size:14px;font-weight:600;line-height:1.5;margin-bottom:24px;white-space:pre-line}
+.song-text b{color:var(--o)}
+
+/* 찰떡궁합 */
+.center-text{text-align:center}
+.m-top{font-size:30px;font-weight:800;letter-spacing:-1.5px}
+.m-name{color:var(--o);font-size:56px;font-weight:900;letter-spacing:-2px;margin:6px 0 22px}
+.photo{border:10px solid var(--o);aspect-ratio:1/1.1;background:#222 center top/cover;margin:0 8px 28px}
+.m-desc{font-size:20px;font-weight:700;line-height:1.35;margin-bottom:26px;letter-spacing:-1px}
+.m-desc mark{background:var(--g);color:#000;padding:0 4px}
+.toast{position:fixed;left:50%;bottom:40px;transform:translateX(-50%);background:#fff;color:#000;font-weight:700;padding:12px 20px;border-radius:30px;opacity:0;pointer-events:none;transition:.3s;z-index:9}
+.toast.on{opacity:1}
+
+.copyright{margin-top:40px;text-align:center;font-size:8px;line-height:1.4;color:#555;opacity:.6}
+
+/* 화면별 배경이 다를 때만 사용 (생년월일 화면 예시) */
+.app[data-screen="result"]{background-image:url('picture/bg-result.png')}
+
+/* 결과 화면 아이콘 */
+.icon{height:1.4em;width:auto}
+.oneline-wrap{display:flex;align-items:center;gap:10px;margin:6px 0 34px}
+.oneline-wrap .oneline{margin:0;flex:1}
+.icon-hat{width:44px;height:auto}
+.song-l{display:flex;align-items:center;gap:8px}
+
+/* 한 줄 평 말풍선 (디자인 반영) */
+.oneline-wrap{display:flex;align-items:flex-start;gap:0;margin:6px 0 34px}
+.icon-hat{width:72px;height:auto;flex:none}
+.oneline-wrap .oneline{
+  position:relative;flex:1;
+  margin:22px 0 0 24px;
+  padding:22px 18px;
+  border-radius:28px;
+  font-size:14px;font-weight:700;line-height:1.4;letter-spacing:-.5px;
+}
+.oneline-wrap .oneline::before{
+  content:"";position:absolute;left:-18px;top:10px;
+  width:12px;height:12px;border-radius:50%;background:var(--o);
+}
+
+/* ===== 디자인 크기에 맞춘 조정 ===== */
+/* 로고 */
+.logo{margin-top:40px}
+.logo img{width:125px}
+
+/* 시작 화면 외계인 */
+#screen-start .art{transform:translateX(18px) scale(1.07);transform-origin:center bottom}
+
+/* 생년월일 화면 외계인 */
+#screen-input .art.small{width:73%}
+
+/* 로딩 화면 링과 외계인 */
+.load-ring{width:245px;height:245px}
+.ring-spin{border:11px solid var(--g);border-top-color:#0a3d0a}
+.load-ring img{width:98%}
+
+/* ===== 결과 화면 아이콘 크기 (디자인 맞춤) ===== */
+#screen-result h2:nth-of-type(1) .icon{height:42px}   /* 총평 */
+#screen-result h2:nth-of-type(2) .icon{height:56px}   /* 띠별운세 */
+.song-l .icon{height:36px}                            /* 추천곡 음표 */
+.icon-hat{width:76px}                                 /* 한 줄 평 모자 외계인 */
+.sec-title{gap:10px}                                  /* 아이콘과 글자 사이 간격 */
