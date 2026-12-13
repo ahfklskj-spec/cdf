@@ -3,7 +3,7 @@
 // image·scheduleUrl은 팀별로 따로 넣고 싶을 때만 추가하세요. (없으면 아래 기본값 사용)
 const DEFAULT_BAND_IMAGE = 'assets/bands/default.jpg';   // 모든 팀 공통 사진 (교체하려면 이 파일을 바꾸세요)
 const TIMETABLE_URL = 'https://www.mintpaper.co.kr/posts/4888';  // 찰떡궁합과 만날 수 있는 시간
-const BAND_IMAGE_DIR = 'data/artist_picture';   // 사진 폴더 (picture 폴더를 쓰면 'picture'로)
+const BAND_IMAGE_DIR = 'artist_picture';   // 사진 폴더 (picture 폴더를 쓰면 'picture'로)
 const BAND_IMAGE_EXT = 'png';            // 확장자
 
 const BANDS = [
